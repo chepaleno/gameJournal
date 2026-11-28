@@ -1,0 +1,17 @@
+.bcg{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color:#0F172A;
+    min-height: 100vh;
+
+}
+
+.main-content {
+  flex: 1 0 auto; /* Основной контент растягивается, занимая всё свободное место */
+}
+
+.footerMain{
+    flex-shrink: 0;
+}
+

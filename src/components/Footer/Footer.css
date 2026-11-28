@@ -1,0 +1,8 @@
+.footerMain {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 100px;
+  height: 100px;
+  background-color: #1e293b;
+}

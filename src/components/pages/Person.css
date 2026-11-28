@@ -1,0 +1,47 @@
+.blockOfSavedGames {
+  max-width: 1300px;
+  margin: 0 auto;
+  margin-top: 20px;
+  width: 100%; /* Растягиваем на всю ширину */
+  padding: 0 20px; /* Отступы по бокам, чтобы не прилипало к краям экрана */
+}
+
+.savedGamesGrid {
+  display: grid;
+  /* auto-fit вместо auto-fill, чтобы карточки заполняли пустоты */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 30px;
+  justify-content: center; 
+  margin-bottom: 20px;
+}
+
+.noGameInCollection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto; /* Центрирует блок внутри родителя */
+  gap: 20px;
+  border-radius: 10px;
+  background-color: #1e293b;
+  padding: 40px; /* Чуть больше отступов */
+  color: #e2e8f0; /* Светлый текст */
+}
+
+.linkToMain {
+  display: flex;
+  background-color: #3b82f6; /* Сделаем кнопку синей, как акцент */
+  color: white; /* Белый текст */
+  text-decoration: none; /* Убираем подчеркивание ссылки */
+  height: 40px;
+  width: 120px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.linkToMain:hover {
+  background-color: #2563eb; /* Темнеет при наведении */
+}
